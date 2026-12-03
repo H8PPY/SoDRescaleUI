@@ -9,6 +9,7 @@ using ConfigTweaks;
 using JSGames.UI;
 using UnityEngine;
 
+
 namespace SoD_RescaleUI
 {
     [BepInPlugin("com.h8ppy.SoDRescaleUI", "RescaleUI", "1.0.0")]
@@ -60,7 +61,7 @@ namespace SoD_RescaleUI
                     // Gameplay UI Scaling
                     if (toolbar != null) toolbar.transform.SetLocalScaleForChildren(GameplayUIScaleFactor);
                     if (avatarControls != null) avatarControls.transform.SetLocalScaleForChildren(GameplayUIScaleFactor);
-                    if (chatHistory != null) chatHistory.transform.SetLocalScaleForChildren(GameplayUIScaleFactor);
+                    //if (chatHistory != null) chatHistory.transform.SetLocalScaleForChildren(GameplayUIScaleFactor);
                     if (options != null) options.transform.SetLocalScaleForChildren(GameplayUIScaleFactor);
                 }
             };
