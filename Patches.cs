@@ -87,8 +87,6 @@ namespace SoD_UITweaks
         }
     }
 
-    // TODO: Change the hud to make it work properly, also remove debug elements.
-    // This hud scales, really weirdly, and also has issues with debug elements showing.
     [HarmonyLib.HarmonyPatch(typeof(UiSquadTacticsHUD), "Initialize")]
     public static class UiSquadTacticsHUDRescale
     {
@@ -139,8 +137,6 @@ namespace SoD_UITweaks
     #endregion
 
     #region Other UI Tweaks
-    // TODO: Remove the debug elements from the UI. Prevents players from breaking their game semi-permanently.
-    // Debug buttons on the top ("DEV", "QA", and "Staging") when pressed, cause the connection to the server to break.
     [HarmonyLib.HarmonyPatch(typeof(UiOptions), "Initialize")]
     public static class UiOptionsRescale
     {
