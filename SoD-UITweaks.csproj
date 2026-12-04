@@ -7,8 +7,8 @@
     <ProjectGuid>{D0DC54D7-6806-49F1-9F1E-13C2083C79E1}</ProjectGuid>
     <OutputType>Library</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
-    <RootNamespace>SoD_RescaleUI</RootNamespace>
-    <AssemblyName>SoD-RescaleUI</AssemblyName>
+    <RootNamespace>SoD_UITweaks</RootNamespace>
+    <AssemblyName>SoD-UITweaks</AssemblyName>
     <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
     <FileAlignment>512</FileAlignment>
     <Deterministic>true</Deterministic>
@@ -29,7 +29,8 @@
     <OutputPath>bin\Release\</OutputPath>
     <DefineConstants>TRACE</DefineConstants>
     <ErrorReport>prompt</ErrorReport>
-    <WarningLevel>4</WarningLevel>
+    <WarningLevel>5</WarningLevel>
+    <AllowUnsafeBlocks>false</AllowUnsafeBlocks>
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="0Harmony">
@@ -490,7 +491,8 @@
     <Compile Include="Helpers.cs" />
     <Compile Include="Main.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
-    <Compile Include="RescaleUI.cs" />
+    <Compile Include="Patches.cs" />
+    <Compile Include="Tweaks\UIFixes.cs" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
